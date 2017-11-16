@@ -1,4 +1,4 @@
-## Ansible Playbook Test
+## Ansible Playbook Test Overview
 The default template is set up to run all ansible tests that live in `/tests/ansible-playbooks`. The structure of these tests should be a directory containing a `playbook.yml` that will be called when the template runs. That directory can optionally have a output directory named `reports.d` whose contents will be archived when the test completes.
 
 ## Steps
