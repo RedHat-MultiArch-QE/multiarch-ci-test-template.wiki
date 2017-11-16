@@ -1,7 +1,7 @@
-## Test Overview
+### Test Overview
 The default template is set up to run all ansible tests that live in `/tests/ansible-playbooks`. The structure of these tests should be a directory containing a `playbook.yml` that will be called when the template runs. That directory can optionally have a output directory named `reports.d` whose contents will be archived when the test completes.
 
-## Steps
+### Steps
 1. On you're local command line, clone the new repo.
 ```
 $ git clone https://github.com/[github-username]/multiarch-ci-test-template
