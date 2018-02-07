@@ -11,6 +11,8 @@ For here, you can overwrite the variable as follows.
 config.variableName = variableValue
 ```
 
+A few of these variables have an _Overwrites Default_ variable that can be used to change the default at runtime. This is most commonly done through the `params` object, which is exposed to the job via the build parameters. Others you can overwrite using the `env` object, which can be added in the Jenkins `configure` settings.
+
 ## Configurable Variables
 ### version
 * _Available Since_: `v0.2`
