@@ -150,7 +150,7 @@ config.variableName = variableValue
 
 ### jenkinsMasterUrl
 * _Available Since_: `v0.2`
-* _Default Value_: ``
+* _Default Value_: `''`
 * _Description_: `URL of the Jenkins master that cinch will use to connect the provisioned host as a slave.`
 * _Overridden By_: `env.JENKINS_MASTER_URL`
 * _Required_: `false`
@@ -159,7 +159,7 @@ config.variableName = variableValue
 
 ### jswarmExtraArgs
 * _Available Since_: `v0.2`
-* _Default Value_: ``
+* _Default Value_: `''`
 * _Description_: `Extra arguments passed to the jswarm call. Allows for the connection to be tunneled in the case of an OpenShift hosted Jenkins.`
 * _Overridden By_: `env.JSWARM_EXTRA_ARGS`
 * _Required_: `false`
