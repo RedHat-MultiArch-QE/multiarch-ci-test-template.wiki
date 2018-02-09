@@ -20,6 +20,7 @@ config.hostrequires = [[ tag: "pool", op: "=", value: "name-of-pool" ]]
 You can request a specific host by setting the following:
 ```
 config.hostrequires = [[ tag: "hypervisor", op: "=", value: "" ]]
+```
 
 ### Combining Specifications
 You can even combine specifications by separating the inner structures with commas. For example, this would provision a bare metal host in pool "name-of-pool".
