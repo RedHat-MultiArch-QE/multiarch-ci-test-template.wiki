@@ -1,5 +1,9 @@
 # Getting Started
-The only current Jenkins [instance](https://multiarch-qe-jenkins.rhev-ci-vms.eng.rdu2.redhat.com) equipped with the tools and configuration capable of running this test template is internal to RedHat. This guide assumes that you have admin access to this enviroment, or have been able to set up an equivalent enviroment with the [Multi-Arch CI Provisioner](https://github.com/RedHat-MultiArch-QE/multiarch-ci-provisioner) installed.
+The only current Jenkins [instance](https://multiarch-qe-jenkins.rhev-ci-vms.eng.rdu2.redhat.com) equipped with the tools and configuration capable of running this test template is internal to RedHat. This guide assumes that you have admin access to this enviroment, or have been able to set up an equivalent environment with the [Multi-Arch CI Provisioner](https://github.com/RedHat-MultiArch-QE/multiarch-ci-provisioner) installed.
+
+## Getting Access to a Testing Environment
+1. If you are a RedHat employee, you can file a ticket to get access to the [Multi-Arch QE Jenkins environment](https://multiarch-qe-jenkins.rhev-ci-vms.eng.rdu2.redhat.com).
+2. If you are trying to set up your own multi-arch capable testing system, you'll want to start by following the instructions to set up or integrate into your environment the [Multi-Arch QE Provisioner](https://github.com/RedHat-MultiArch-QE/multiarch-ci-provisioner/wiki/Home).
 
 ## Forking the Template
 1. In the github UI, fork this project.
