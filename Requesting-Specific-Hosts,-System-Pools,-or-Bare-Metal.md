@@ -1,0 +1,2 @@
+h1. Host Requirements
+The test template try to make it easy to specify host requirements, by exposing them to the user in multiple ways. If you're familiar with linchpin topologies, you could go ahead and edit the topology file to specify your requests in the "hostrequires" block the same way you would do so using beaker xml. However, for simplicity, this is also configurable by passing in a hostrequires specification directly into the [ProvisioningConfig's](https://github.com/RedHat-MultiArch-QE/wiki/ProvisioningConfig) hostrequires variable.
