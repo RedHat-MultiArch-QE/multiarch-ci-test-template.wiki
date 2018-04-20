@@ -1,6 +1,6 @@
 Under the hood, the test template simply passes a topology file to beaker for provisioning.
 
-If beaker is timing out, you can simply update the following options in workspace/topologies/jenkins-slave.yml:
+If beaker is timing out, you can simply update the following options in `workspace/topologies/jenkins-slave.yml`:
 ```
 # options to configure amount of time spent polling beaker:
 # 60 attempts with 60 seconds wait time between them,
