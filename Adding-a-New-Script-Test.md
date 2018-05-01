@@ -1,7 +1,7 @@
 ### Test Overview
 **Important** The default template will not run scripts by default. This is a feature planned for a future release.
 When it is released, it will work roughly as follows:
-The default template will set up to run be able to run all scripts that live in `/tests/scripts`. The structure of these tests should be a directory containing a `run-test.sh` that will be called when the script runs. The test directory can optionally have a output directory named `artifacts` whose contents will be archived when the test completes.
+The default template will set up to run be able to run all scripts that live in `/tests/scripts`. The structure of these tests should be a directory containing a `test.sh` that will be called when the script runs. The test directory can optionally have a output directory named `artifacts` whose contents will be archived when the test completes.
 
 ### Steps
 1. On you're local command line, clone the new repo.
