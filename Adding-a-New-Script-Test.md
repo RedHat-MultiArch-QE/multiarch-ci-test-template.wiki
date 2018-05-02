@@ -17,3 +17,15 @@ $ git push
 ```
 
 4. Run the test via the Jenkins UI.
+
+
+### Archiving Your Test Output
+Most tests have some sort of output they'd like to save. For the test template, we set it up so that anything under the following structure will be archived when the test completes:
+```
+/tests/scripts/[your-test-name]/artifacts
+```
+
+### Generating JUnit Reports
+Somes tests have output junit results xml. For the test template, we set it up so that any xml file under the following structure will be reported as junit xml when the test completes:
+```
+/tests/scripts/[your-test-name]/reports
