@@ -11,33 +11,7 @@ The test template exposes much of its configuration through the test parameters.
 * _Type_: `String`
 * _Valid Values_: `x86_64`, `ppc64le`, `aarch64`, `s390x`
 
-### SSHPRIVKEYCREDENTIALID
-* _Available Since_: `v0.3`
-* _Default Value_: `SSHPRIVKEY`
-* _Description_: `SSH private key Jenkins credential ID for Beaker/SSH operations.`
-* _Required_: `true`
-* _Type_: `String`
 
-### SSHPUBKEYCREDENTIALID
-* _Available Since_: `v0.3`
-* _Default Value_: `SSHPUBKEY`
-* _Description_: `SSH public key Jenkins credential ID for Beaker/SSH operations.`
-* _Required_: `true`
-* _Type_: `String`
-
-### KEYTABID
-* _Available Since_: `v0.3`
-* _Default Value_: `KEYTAB`
-* _Description_: `Kerberos keytab file Jenkins credential ID for Beaker/SSH operations.`
-* _Required_: `true`
-* _Type_: `String`
-
-### JENKINSSLAVECREDENTIALID
-* _Available Since_: `v0.3`
-* _Default Value_: `JENKINS_SLAVE_CREDENTIALS`
-* _Description_: `Jenkins slave credential ID for connecting slaves using cinch via JSwarm.`
-* _Required_: `true` unless runOnSlave is set to false in ProvisioningConfig
-* _Type_: `String`
 
 ### LIBRARIES_REPO
 * _Available Since_: `v0.3`
@@ -79,4 +53,35 @@ The test template exposes much of its configuration through the test parameters.
 * _Default Value_: `''`
 * _Description_: `Contains the CI_MESSAGE for a message bus triggered build.'
 * _Required_: `false`
+* _Type_: `String`
+
+## Deprecated
+Several parameters where deprecated in v1.0 in favor of simplifying the template. See [Configuring Secrets, Keytabs, and Keys|Configuring Secrets, Keytabs, and Keys] for more details.
+
+### SSHPRIVKEYCREDENTIALID
+* _Available In Versions_: `v0.3`
+* _Default Value_: `SSHPRIVKEY`
+* _Description_: `SSH private key Jenkins credential ID for Beaker/SSH operations.`
+* _Required_: `true`
+* _Type_: `String`
+
+### SSHPUBKEYCREDENTIALID
+* _Available In Versions_: `v0.3`
+* _Default Value_: `SSHPUBKEY`
+* _Description_: `SSH public key Jenkins credential ID for Beaker/SSH operations.`
+* _Required_: `true`
+* _Type_: `String`
+
+### KEYTABID
+* _Available In Versions_: `v0.3`
+* _Default Value_: `KEYTAB`
+* _Description_: `Kerberos keytab file Jenkins credential ID for Beaker/SSH operations.`
+* _Required_: `true`
+* _Type_: `String`
+
+### JENKINSSLAVECREDENTIALID
+* _Available In Versions_: `v0.3`
+* _Default Value_: `JENKINS_SLAVE_CREDENTIALS`
+* _Description_: `Jenkins slave credential ID for connecting slaves using cinch via JSwarm.`
+* _Required_: `true` unless runOnSlave is set to false in ProvisioningConfig
 * _Type_: `String`
