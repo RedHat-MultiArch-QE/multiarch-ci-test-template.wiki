@@ -1,4 +1,3 @@
-# Template Parameters
 The test template exposes much of its configuration through the test parameters.
 
 ## Parameter List
