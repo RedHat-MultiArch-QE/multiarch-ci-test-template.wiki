@@ -11,8 +11,6 @@ The test template exposes much of its configuration through the test parameters.
 * _Type_: `String`
 * _Valid Values_: `x86_64`, `ppc64le`, `aarch64`, `s390x`
 
-
-
 ### LIBRARIES_REPO
 * _Available Since_: `v0.3`
 * _Default Value_: `https://github.com/RedHat-MultiArch-QE/multiarch-ci-libraries`
@@ -56,7 +54,7 @@ The test template exposes much of its configuration through the test parameters.
 * _Type_: `String`
 
 ## Deprecated
-Several parameters where deprecated in v1.0 in favor of simplifying the template. See [Configuring Secrets, Keytabs, and Keys|Configuring Secrets, Keytabs, and Keys] for more details.
+Several parameters where deprecated in v1.0 in favor of simplifying the template. See [[Configuring Secrets, Keytabs, and Keys|Configuring Secrets, Keytabs, and Keys]] for more details.
 
 ### SSHPRIVKEYCREDENTIALID
 * _Available In Versions_: `v0.3`
