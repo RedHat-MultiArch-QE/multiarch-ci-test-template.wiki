@@ -1,4 +1,4 @@
-As of version v1.0, we've removed the parameters for overriding ssh keys, keytabs, and the credentials that cinch uses to connect the slave. This was done to remove some of the clutter from the params section, so that we could present as simple a Jenkinsfile as possible. If the defaults are not sufficient for you project, you can override these just as you did in versions prior. Here is the snipped for that configuration, which you can add to the Jenkinsfile in the parameters block.
+As of release v1.0, we've removed the parameters for overriding ssh keys, keytabs, and the credentials that cinch uses to connect the slave. This was done to remove some of the clutter from the params section, so that we could present as simple a Jenkinsfile as possible. If the defaults are not sufficient for you project, you can override these just as you did in versions prior. Here is the snipped for that configuration, which you can add to the Jenkinsfile in the parameters block.
 ```
 string(
   defaultValue: 'redhat-multiarch-qe-sshprivkey',
@@ -22,7 +22,7 @@ string(
 ),
 ```
 
-Version v1.0 also introduced a way to override the Kerberos service principal credential ID.
+Release v1.0 also introduced a way to override the Kerberos service principal credential ID.
 ```
 string(
   defaultValue: 'redhat-multiarch-qe-krbprincipal',
