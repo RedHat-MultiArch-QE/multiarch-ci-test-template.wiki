@@ -27,7 +27,7 @@ The only current Jenkins [instance](https://multiarch-qe-jenkins.rhev-ci-vms.eng
 
 5. Select `OK` at the bottom of the page.
 
-6. Under `Branch Sources` select `Add source->Github`.
+6. Under `Branch Sources` select `Source->Git`.
 ![Adding Github Branch Source](https://github.com/RedHat-MultiArch-QE/multiarch-ci-test-template/blob/master/assets/branchsource.png)
 
 6. In the new `Branch Sources->Git` section, fill in the `Project Repository` filed with the Github URL of your fork of this project.
