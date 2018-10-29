@@ -10,7 +10,7 @@ The only current Jenkins [instance](https://multiarch-qe-jenkins.rhev-ci-vms.eng
 ![Forking on Github](https://github.com/RedHat-MultiArch-QE/multiarch-ci-test-template/blob/master/assets/fork.png)
 
 ## Creating Your Own Jenkins Job
-1. Log in to [Multi-Arch QE Jenkins](https://multiarch-qe-aos-jenkins.rhev-ci-vms.eng.rdu2.redhat.com).
+1. Log in to [Multi-Arch QE Jenkins](https://multiarch-qe-jenkins.rhev-ci-vms.eng.rdu2.redhat.com).
 ![Logging in to Jenkins](https://github.com/RedHat-MultiArch-QE/multiarch-ci-test-template/blob/master/assets/login.png)
 
 2. Navigate to your teams directory. You may need a create a directory for your team if one does not already exist.
