@@ -27,3 +27,21 @@ You can even combine specifications by separating the inner structures with comm
 ```
 config.hostrequires = [[ tag: "pool", op: "=", value: "name-of-pool" ], [ tag: "hypervisor", op: "=", value: "" ]]
 ```
+
+## Advanced Specifications / Wildcards
+Beaker uses SQL queries to filter database records against the criteria that you supply in 'hostrequires'. This means that we can taken advantage of this knowledge of how these work to perform more advanced requests. As specified in the [Beaker XML Docs](https://beaker-project.org/docs/user-guide/job-xml.html), the four operations supported in the `op` tag are `!=`, `like`, `==` and `=`. The last two are the same, and they test if the `value` of the attribute specified by `tag` is an exact character by character match. The opposite of that behavior is available through !=`, which tests to see that `value` of the attribute specified by `tag` is explicitly *not* a character by character match.
+
+The `like` operation is more complicated. It performs an [SQL LIKE](https://www.w3schools.com/sql/sql_like.asp) operation of the template provided in `value` against the attribute specified by `tag`. Like supports wild card characters:
+
+* `%` Match any number of characters
+* `_` Match a single character
+
+As an example, if you were trying to match any host with a hostname that begins with `qe-`, you could specify the following in the `value` parameter.
+```
+"qe-%"
+```
+
+If you wanted to match hosts with names matching the following pattern 'qe-box-#', where `#` represents any single digit, you could match that using the following in the `value` parameter.
+```
+"qe-box-_"
+```
