@@ -1,6 +1,18 @@
 Sometimes, an effective way of monitoring the results of a test involve emailing those results upon test completion. You can find an example of how this can be done in the [Ansible Engine Test](https://github.com/RedHat-MultiArch-QE/multiarch-ci-test-ansible-engine/blob/master/Jenkinsfile), and I will summarize the essentials below.
 
 ## The Email-Ext Plugin
+The first thing to do to begin working with email is to ensure that the email-ext plugin installed. You can do this by going to your Jenkins, navigating to `Manage Jenkins > Manage Plugins > Installed` and search for `Email Extension Plugin`.
+
+Once you've confirmed that is present, you need to configure it. You can do this by going to `Manage Jenkins > Configure System` and scrolling down to `Extended E-mail Notification`.
+
+Here, the two most important things to set are the `SMTP server` and the `Default user E-mail suffix`.
+##### SMTP server
+Should be set to something like `smpt.example.com`.
+##### Default user E-mail suffix
+Should be set to something like `@example.com`.
+
+Feel feel to look through and fill out any other default values you may deem relevant.
+Finally, hit `Save` or `Apply` to ensure your changes are made permanent.
 
 ## Updating the Test Template
 The key edits that need to be made to the test template are that recipients list should be added as a parameter, and that a call to the `emailext` step should be made. These are described in further detail below.
