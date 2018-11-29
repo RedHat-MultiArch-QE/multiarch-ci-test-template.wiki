@@ -82,3 +82,4 @@ Several parameters where deprecated in v1.0 in favor of simplifying the template
 * _Description_: `Jenkins slave credential ID for connecting slaves using cinch via JSwarm.`
 * _Required_: `true` unless runOnSlave is set to false in ProvisioningConfig
 * _Type_: `String`
+
