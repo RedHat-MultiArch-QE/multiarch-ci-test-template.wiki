@@ -9,9 +9,9 @@ pipelineTriggers(
         [
           $class: 'CIBuildTrigger',
           checks: [],
-          overrides: [topic: "Consumer.rh-jenkins-ci-plugin.${UUID}.VirtualTopic.qe.ci.>"],
+          overrides: [topic: "Consumer.rh-jenkins-ci-plugin.${UUID}.VirtualTopic.eng.brew.>"],
           providerName: 'Red Hat UMB',
-          selector: "name = '${PKG_NAME}' AND CI_TYPE = 'brew-tag' AND tag LIKE '${RELEVANT_TAG}'"
+          selector: "name = '${PKG_NAME}' AND type = 'Tag' AND tag LIKE '${RELEVANT_TAG}'"
         ]
       ]
 ),
