@@ -1,14 +1,14 @@
 The test template exposes much of its configuration through the test parameters.
 
 ## Parameter List
-
 ### ARCHES
-* _Available Since_: `v0.3`
+* _Available Since_: `v1.2.1`
 * _Default Value_: `x86_64,ppc64le`
 * _Description_: `A comma separated list of architectures to run the test on.`
 * _Required_: `true`
-* _Type_: `String`
+* _Type_: `ValidatingStringParameterDefinition`
 * _Valid Values_: `x86_64`, `ppc64le`, `aarch64`, `s390x`
+* _Validation Regex_: `^(?:x86_64|ppc64le|aarch64|s390x)(?:,\\s*(?:x86_64|ppc64le|aarch64|s390x))*$`
 
 ### LIBRARIES_REPO
 * _Available Since_: `v0.3`
@@ -82,4 +82,12 @@ Several parameters where deprecated in v1.0 in favor of simplifying the template
 * _Description_: `Jenkins slave credential ID for connecting slaves using cinch via JSwarm.`
 * _Required_: `true` unless runOnSlave is set to false in ProvisioningConfig
 * _Type_: `String`
+
+### ARCHES
+* _Available In Versions_: `v0.3`-`v1.2.0`
+* _Default Value_: `x86_64,ppc64le`
+* _Description_: `A comma separated list of architectures to run the test on.`
+* _Required_: `true`
+* _Type_: `String`
+* _Valid Values_: `x86_64`, `ppc64le`, `aarch64`, `s390x`
 
