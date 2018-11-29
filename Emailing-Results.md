@@ -3,7 +3,10 @@ Sometimes, an effective way of monitoring the results of a test involve emailing
 ## The Email-Ext Plugin
 
 ## Updating the Test Template
-### Subscriber's Parameter
+The key edits that need to be made to the test template are that recipients list should be added as a parameter, and that a call to the `emailext` step should be made. These are described in further detail below.
+
+### Recipients List Parameter
+This is an optional addition since your recipient list may be fixed. It's useful, however, at times where you may want to add individuals for specifics builds or to turn off emails for a test build by overriding it to a blank list of recipients.
 ```
 string(
     defaultValue: '',
@@ -27,6 +30,7 @@ def emailBody = "Results for ${env.JOB_NAME} - Build #${currentBuild.number}\n\n
     )
 ```
 #### Parameters
+Here are the key parameters to sending an email. A full list is available in the [Jenkins Pipeline Reference docs](https://jenkins.io/doc/pipeline/steps/email-ext/).
 ##### subject
 The subject of your email.
 ##### body
