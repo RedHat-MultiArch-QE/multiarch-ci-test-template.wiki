@@ -8,10 +8,15 @@ pipelineTriggers(
       [
         [
           $class: 'CIBuildTrigger',
-          checks: [],
-          overrides: [topic: "Consumer.rh-jenkins-ci-plugin.${UUID}.VirtualTopic.eng.brew.>"],
-          providerName: 'Red Hat UMB',
-          selector: "name = '${PKG_NAME}' AND type = 'Tag' AND tag LIKE '${RELEVANT_TAG}'"
+          noSquash: true,
+          providerData:
+            [
+            $class: 'ActiveMQSubscriberProviderData',
+            name: 'Red Hat UMB',
+            overrides: ['Consumer.rh-jenkins-ci-plugin.${UUID}.VirtualTopic.eng.brew.>'],
+            selector: "name = '${PKG_NAME}' AND type = 'Tag' AND tag LIKE '${RELEVANT_TAG}'",
+            timeout: null
+          ]
         ]
       ]
 ),
